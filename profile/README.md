@@ -22,8 +22,8 @@
 
 | Repo | What it is |
 |------|------------|
-| **[chromafx](https://github.com/chromafx/chromafx)** | Library — BMP, PNG, JPEG, GIF, TGA, TIFF, ICO + filters on .NET 10; opt-in `ChromaFx.PixelArt`, `ChromaFx.Retro`, and `ChromaFx.Native` (still WebP/AVIF/JPEG XL) |
-| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, GIF preview, canvas size, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.4.0`) |
+| **[chromafx](https://github.com/chromafx/chromafx)** | Library — BMP, PNG, JPEG, GIF, TGA, TIFF, ICO + filters on .NET 10; opt-in `ChromaFx.PixelArt`, `ChromaFx.Retro`, and `ChromaFx.Native` (WebP/AVIF/JPEG XL) |
+| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, anim preview, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.4.0`) |
 | **[chromafx-site](https://github.com/chromafx/chromafx-site)** | Docs for [chromafx.net](https://chromafx.net) (Cloudflare Pages) |
 | **[.github](https://github.com/chromafx/.github)** | Organization profile README |
 
@@ -34,9 +34,9 @@
 - **Lean stack** — no third-party NuGet dependencies on the hot path
 - **Pixel art (opt-in)** — Scale2x / Scale3x / Hq2x–4x / CleanEdge / Eagle / SaI and `RotateSprite` / `CleanEdgeRotate` via `ChromaFx.PixelArt`
 - **Retro (opt-in)** — palettes + Millennium / classic FX / plasma / fire via `ChromaFx.Retro`
-- **Native codecs (opt-in)** — still WebP, AVIF, and JPEG XL via `ChromaFx.Native` (animated decode Unreleased / next cut); the meta-package stays free of native binaries
+- **Native codecs (opt-in)** — WebP, AVIF, and JPEG XL via `ChromaFx.Native` (still + animated); the meta-package stays free of native binaries
 
-Current NuGet line is **0.6.6** (tag-only releases; 0.x may still change before 1.0):
+Current NuGet line is **0.6.7** (tag-only releases; 0.x may still change before 1.0):
 
 ```bash
 dotnet add package ChromaFx
@@ -44,7 +44,7 @@ dotnet add package ChromaFx
 dotnet add package ChromaFx.PixelArt
 # optional retro palettes + FX:
 dotnet add package ChromaFx.Retro
-# optional still WebP / AVIF / JPEG XL:
+# optional WebP / AVIF / JPEG XL:
 dotnet add package ChromaFx.Native
 ```
 
