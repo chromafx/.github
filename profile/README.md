@@ -23,7 +23,7 @@
 | Repo | What it is |
 |------|------------|
 | **[chromafx](https://github.com/chromafx/chromafx)** | Library — managed codecs + filters on .NET 10; opt-in PixelArt, Retro, and Native (WebP/AVIF/JPEG XL, still + animated) |
-| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, anim preview, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.5.0`) |
+| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, anim preview, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.6.0`) |
 | **[chromafx-site](https://github.com/chromafx/chromafx-site)** | Docs for [chromafx.net](https://chromafx.net) (Cloudflare Pages) |
 | **[.github](https://github.com/chromafx/.github)** | Organization profile README |
 
