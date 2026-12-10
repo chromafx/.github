@@ -36,7 +36,7 @@
 - **Retro (opt-in)** — palettes + Millennium / classic FX / plasma / fire via `ChromaFx.Retro`
 - **Native codecs (opt-in)** — WebP, AVIF, and JPEG XL via `ChromaFx.Native` (still + animated); the meta-package stays free of native binaries
 
-NuGet gallery is **0.8.0**, the final break batch and 1.0 API candidate; master heads toward **0.9 / 1.0** (tag-only releases):
+NuGet gallery is **0.8.1**, the 1.0 API candidate (0.8.x may still carry breaks; see migration); master heads toward **0.9 / 1.0-rc** (API freeze) (tag-only releases):
 
 ```bash
 dotnet add package ChromaFx
