@@ -23,7 +23,7 @@
 | Repo | What it is |
 |------|------------|
 | **[chromafx](https://github.com/chromafx/chromafx)** | Library — managed codecs + filters on .NET 10; opt-in PixelArt, Retro, and Native (WebP/AVIF/JPEG XL, still + animated) |
-| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, anim preview, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.6.0`) |
+| **[chromalab](https://github.com/chromafx/chromalab)** | Desktop image editor (Avalonia) — layers, filters, macros/bulk, ORA, anim preview, Lucide toolbar; [releases](https://github.com/chromafx/chromalab/releases) (`v0.6.1`) |
 | **[chromafx-site](https://github.com/chromafx/chromafx-site)** | Docs for [chromafx.net](https://chromafx.net) (Cloudflare Pages) |
 | **[.github](https://github.com/chromafx/.github)** | Organization profile README |
 
@@ -36,7 +36,7 @@
 - **Retro (opt-in)** — palettes + Millennium / classic FX / plasma / fire via `ChromaFx.Retro`
 - **Native codecs (opt-in)** — WebP, AVIF, and JPEG XL via `ChromaFx.Native` (still + animated); the meta-package stays free of native binaries
 
-NuGet gallery is **0.7.1**; master is the **0.8 / 1.0-candidate** break batch (tag-only releases):
+NuGet gallery is **0.8.0**, the final break batch and 1.0 API candidate; master heads toward **0.9 / 1.0** (tag-only releases):
 
 ```bash
 dotnet add package ChromaFx
