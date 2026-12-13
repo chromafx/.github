@@ -33,19 +33,16 @@
 - **Explicit API** — `Mutate` / `Clone`, typed encoders, public `ImageFormats` registry
 - **Lean stack** — no third-party NuGet dependencies on the hot path
 - **Pixel art (opt-in)** — Scale2x / Scale3x / Hq2x–4x / CleanEdge / Eagle / SaI and `RotateSprite` / `CleanEdgeRotate` via `ChromaFx.PixelArt`
-- **Retro (opt-in)** — palettes + Millennium / classic FX / plasma / fire via `ChromaFx.Retro`
+- **Retro (opt-in)** — palettes + Millennium / classic FX / plasma / fire / Scanlines / Crt via `ChromaFx.Retro`
 - **Native codecs (opt-in)** — WebP, AVIF, and JPEG XL via `ChromaFx.Native` (still + animated); the meta-package stays free of native binaries
 
-NuGet gallery is **0.8.1**, the 1.0 API candidate (0.8.x may still carry breaks; see migration); master heads toward **0.9 / 1.0-rc** (API freeze) (tag-only releases):
+NuGet **0.8.1** — package layout and SemVer: [packages](https://chromafx.net/guide/packages).
 
 ```bash
 dotnet add package ChromaFx
-# optional pixel-art upscaling / rotation:
-dotnet add package ChromaFx.PixelArt
-# optional retro palettes + FX:
-dotnet add package ChromaFx.Retro
-# optional WebP / AVIF / JPEG XL:
-dotnet add package ChromaFx.Native
+dotnet add package ChromaFx.PixelArt   # optional
+dotnet add package ChromaFx.Retro      # optional
+dotnet add package ChromaFx.Native     # optional
 ```
 
 ```csharp
